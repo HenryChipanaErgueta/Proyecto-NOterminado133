@@ -1,0 +1,184 @@
+/* --- ESTILOS DE LA VENTANA EMERGENTE (MODAL) --- */
+
+.auth-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85); /* Fondo negro semitransparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Por encima de TODO */
+    backdrop-filter: blur(3px); /* Efecto borroso suave detrás */
+}
+
+.auth-modal-container {
+    background-color: #06110e; /* Mismo verde oscuro del nav */
+    border: 1px solid #cba876; /* Borde dorado fino */
+    border-radius: 4px;
+    width: 90%;
+    max-width: 800px; /* Ancho máximo para las dos columnas */
+    padding: 40px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    animation: modalSlideUp 0.4s ease; /* Animación de entrada */
+}
+
+@keyframes modalSlideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.auth-close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: #cba876;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+}
+
+.auth-close-btn:hover {
+    color: #fce3b8;
+}
+
+.auth-content {
+    display: flex;
+    gap: 40px;
+}
+
+.auth-column {
+    flex: 1; /* Mitad y mitad */
+}
+
+.auth-title {
+    color: #cba876;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Estilo de los grupos de Input (Label + Campo) */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-group label {
+    color: #cba876;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* ESTILO DE LOS INPUTS COMO EN TU FOTO */
+.input-group input {
+    background-color: #0a1a15; /* Un pelín más claro que el fondo */
+    border: 1px solid #142820; /* Borde muy sutil inicial */
+    border-radius: 2px;
+    padding: 10px 15px;
+    color: #fce3b8; /* Texto de escritura claro */
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #cba876; /* Borde dorado al hacer clic */
+    box-shadow: 0 0 5px rgba(203, 168, 118, 0.3);
+}
+
+.auth-link-simple {
+    color: #cba876;
+    font-size: 12px;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.auth-link-simple:hover {
+    color: #fce3b8;
+}
+
+/* Checkboxes */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    accent-color: #cba876; /* Color dorado para el check */
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    color: #cba876;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* BOTONES DE ENVIAR */
+.auth-submit-btn {
+    border: none;
+    border-radius: 2px;
+    padding: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* Botón ENTRAR (Un dorado sólido) */
+.btn-entrar {
+    background-color: #cba876;
+    color: #06110e; /* Texto oscuro */
+}
+
+.btn-entrar:hover {
+    background-color: #fce3b8;
+}
+
+/* Botón CREAR CUENTA (Más oscuro, con borde dorado opcional o un tono diferente) */
+.btn-crear {
+    background-color: #142820; /* Verde más oscurito */
+    color: #cba876;
+    border: 1px solid #cba876;
+}
+
+.btn-crear:hover {
+    background-color: #1a352a;
+    color: #fce3b8;
+}
+
+/* Divisor central */
+.auth-divider {
+    width: 1px;
+    background-color: #142820;
+}
+
+/* Utilidades rápidas */
+.mt-3 { margin-top: 15px; }
+/* Estilo para el error de contraseñas */
+.mensaje-error-contrasena {
+    color: #ff6b6b; /* Un rojo suave que resalta en el fondo oscuro */
+    font-size: 12px;
+    margin-top: -5px;
+    margin-bottom: 0;
+    font-weight: bold;
+}

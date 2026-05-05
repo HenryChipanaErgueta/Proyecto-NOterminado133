@@ -1,0 +1,156 @@
+.navbar {
+    background-color: #06110e;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    border-bottom: 1px solid #142820;
+}
+
+.nav-espacio {
+    width: 24px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #cba876;
+    font-size: 13px;
+    letter-spacing: 1.2px;
+    transition: color 0.3s ease;
+    position: relative; /* ¡Clave! Mantiene la barrita pegada al texto */
+}
+
+/* La barrita animada (empieza con ancho 0) */
+.nav-links li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1.5px; /* Grosor de la barrita */
+    bottom: -6px; /* Distancia entre el texto y la barrita */
+    left: 0;
+    background-color: #cba876;
+    transition: width 0.3s ease-in-out; /* La animación fluida */
+}
+
+/* El efecto cuando pasas el mouse por encima */
+.nav-links li a:hover::after {
+    width: 100%; /* La barrita crece al 100% del texto */
+}
+
+.nav-links li a:hover {
+    color: #fce3b8;
+}
+
+/* El efecto fijo para el botón seleccionado (CITA ONLINE) */
+.activo::after {
+    width: 100% !important; /* Mantiene la barrita extendida */
+}
+
+.activo {
+    color: #fce3b8 !important; /* Texto un poco más brillante */
+}
+
+.flechita {
+    font-size: 9px;
+    margin-left: 4px;
+    display: inline-block;
+    transform: scaleX(1.5);
+}
+
+.nav-iconos {
+    display: flex;
+    align-items: center;
+}
+
+.icono-usuario {
+    background: none;
+    border: none;
+    color: #cba876;
+    cursor: pointer;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    transition: color 0.3s ease;
+}
+
+.icono-usuario:hover {
+    color: #fce3b8;
+}
+/* --- ESTILOS PARA LOS MENÚS DESPLEGABLES --- */
+
+.menu-desplegable {
+    position: relative; /* Clave: Mantiene al submenú pegado a su botón padre */
+}
+
+/* La cajita del submenú */
+.submenu {
+    position: absolute;
+    top: 30px; /* Lo empuja un poco hacia abajo */
+    left: 0;
+    background-color: #06110e; /* Mismo verde oscuro elegante */
+    border: 1px solid #142820;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    min-width: 200px; /* Ancho de la cajita */
+    
+    /* Efecto invisible inicial */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px); /* Empieza un poco más abajo para el efecto de subir */
+    transition: all 0.3s ease;
+    z-index: 1000; /* Asegura que flote por encima de las fotos del catálogo */
+}
+
+/* Cuando pasas el ratón por "Piercings" o "Joyería", aparece el submenú */
+.menu-desplegable:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Espaciado de los botones dentro del submenú */
+.submenu li a {
+    display: block;
+    padding: 12px 20px;
+    font-size: 12px;
+}
+
+/* Apagamos la línea dorada animada DENTRO del submenú para que no se vea raro */
+.submenu li a::after {
+    display: none; 
+}
+
+/* Efecto al pasar el ratón por las opciones del submenú */
+.submenu li a:hover {
+    background-color: #0a1a15; /* Un verde un pelín más claro al hacer hover */
+    color: #fce3b8;
+}
+/* --- NUEVO ESTILO PARA EL BOTÓN DE AUTH EN EL NAV --- */
+.auth-nav-btn {
+    background: none;
+    border: none;
+    color: #cba876; /* Doradito */
+    font-size: 13px;
+    letter-spacing: 1.2px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    font-family: inherit; /* Usa la misma letra del nav */
+    padding: 0;
+    text-transform: uppercase; /* Todo mayúsculas como los otros links */
+}
+
+.auth-nav-btn:hover {
+    color: #fce3b8; /* Dorado más claro al hover */
+}

@@ -1,0 +1,99 @@
+.pie-pagina {
+    background-color: #040b09;
+    border-top: 1px solid #142820;
+    color: #cba876;
+    padding: 40px 50px 20px 50px;
+    margin-top: 50px;
+}
+
+.pie-contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Centra verticalmente los elementos */
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Las tres columnas ocupan lo mismo para que el centro sea real */
+.pie-logo-espacio, 
+.pie-info-central, 
+.pie-derecha {
+    flex: 1;
+    min-width: 250px; /* Evita que se amontonen en pantallas pequeñas */
+}
+
+/* --- LOGO (Izquierda) --- */
+.pie-logo-espacio {
+    display: flex;
+    justify-content: flex-start;
+}
+
+/* --- INFO CENTRAL (Medio) --- */
+.pie-info-central {
+    text-align: center; /* TODO AL CENTRO */
+}
+
+.pie-info-central h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.pie-info-central p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #a38f6b;
+}
+
+/* --- DERECHA --- */
+.pie-derecha {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Todo pegado a la derecha */
+}
+
+.pie-redes {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.pie-redes a {
+    color: #cba876;
+    width: 24px;
+    height: 24px;
+    transition: all 0.3s ease;
+}
+
+.pie-redes a:hover {
+    color: #fce3b8;
+    transform: translateY(-3px);
+}
+
+.pie-enlaces {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.pie-enlaces a {
+    color: #cba876;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.pie-enlaces a:hover {
+    text-decoration: underline;
+}
+
+.pie-creditos {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #142820;
+}
+
+.pie-creditos p {
+    font-size: 11px;
+    color: #7a6a4d;
+}
